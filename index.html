@@ -5,52 +5,81 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Alex Morgan — WordPress developer crafting custom themes, Elementor builds, and thoughtful digital experiences." />
-  <title>alexmorgan.dev — WordPress Developer</title>
+    content="Pavitar Singh — WordPress developer building custom themes, WooCommerce stores and Elementor websites." />
+  <title>Pavitar Singh — WordPress Developer</title>
+  <meta name="author" content="Pavitar Singh" />
+  <meta name="theme-color" content="#111214" />
+  <meta name="color-scheme" content="dark" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pavitar Singh — WordPress Developer" />
+  <meta property="og:description"
+    content="Custom WordPress themes, WooCommerce stores and Elementor websites. See live projects and how they are built." />
+  <meta property="og:image" content="images/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111214'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='30' fill='%23d7f970'%3EPS%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
     rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pavitar Singh",
+    "jobTitle": "WordPress Developer",
+    "email": "mailto:pavitar3335@gmail.com",
+    "knowsAbout": ["WordPress", "WooCommerce", "Elementor", "PHP", "JavaScript", "Custom WordPress themes"],
+    "subjectOf": [
+      {"@type": "WebSite", "name": "Fictional University", "url": "https://fictional-university.page.gd/"},
+      {"@type": "WebSite", "name": "Thread — Modern Everyday Wear", "url": "https://thread.freepage.cc/"}
+    ]
+  }
+  </script>
 </head>
 
 <body>
+  <a class="skip-link" href="#work">Skip to projects</a>
   <div class="app-shell">
     <header class="topbar">
-      <div class="window-controls" aria-label="Window controls">
+      <div class="window-controls" aria-hidden="true">
         <span class="window-dot red"></span><span class="window-dot amber"></span><span class="window-dot green"></span>
       </div>
-      <div class="workspace-name"><span class="workspace-icon">{ }</span> alexmorgan.dev <span class="workspace-dim">—
+      <div class="workspace-name"><span class="workspace-icon">{ }</span> pavitarsingh.dev <span class="workspace-dim">—
           wordpress portfolio</span></div>
-      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
-      <nav class="top-links">
-        <a href="#work">work</a><a href="#certifications">certs</a><a href="#about">about</a><a
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="top-links">☰</button>
+      <nav class="top-links" id="top-links" aria-label="Main">
+        <a href="#work">work</a><a href="#certifications">certs</a><a href="#about">about</a><a href="#ai">ai</a><a
           href="#contact">contact</a>
       </nav>
     </header>
 
     <div class="workspace">
-      <aside class="activitybar" aria-label="Activity bar">
-        <button class="activity-icon active" aria-label="Explorer">▱</button>
-        <button class="activity-icon" aria-label="Search">⌕</button>
-        <button class="activity-icon" aria-label="Source control">⑂</button>
-        <button class="activity-icon" aria-label="Extensions">⊞</button>
-        <div class="activity-bottom"><button class="activity-icon" aria-label="Settings">⚙</button></div>
+      <aside class="activitybar" aria-hidden="true">
+        <button tabindex="-1" class="activity-icon active" aria-label="Explorer">▱</button>
+        <button tabindex="-1" class="activity-icon" aria-label="Search">⌕</button>
+        <button tabindex="-1" class="activity-icon" aria-label="Source control">⑂</button>
+        <button tabindex="-1" class="activity-icon" aria-label="Extensions">⊞</button>
+        <div class="activity-bottom"><button tabindex="-1" class="activity-icon" aria-label="Settings">⚙</button></div>
       </aside>
 
       <aside class="sidebar">
         <div class="sidebar-title">EXPLORER <span>•••</span></div>
         <div class="folder"><span>⌄</span> PORTFOLIO</div>
-        <nav class="file-tree">
+        <nav class="file-tree" aria-label="Sections">
           <a class="file-link html active" href="#home"><span>◇</span> index.html</a>
           <a class="file-link css" href="#work"><span>#</span> projects.css</a>
           <a class="file-link md" href="#certifications"><span>▣</span> certifications.pdf</a>
           <a class="file-link js" href="#about"><span>JS</span> about.js</a>
           <a class="file-link json" href="#skills"><span>{ }</span> skills.json</a>
+          <a class="file-link ai" href="#ai"><span>✦</span> ai-workflow.md</a>
           <a class="file-link md" href="#contact"><span>▤</span> contact.md</a>
         </nav>
-        <div class="sidebar-foot">1 folder, 5 files<br /><span>UTF-8&nbsp;&nbsp; LF&nbsp;&nbsp; HTML</span></div>
+        <div class="sidebar-foot">1 folder, 6 files<br /><span>UTF-8&nbsp;&nbsp; LF&nbsp;&nbsp; HTML</span></div>
       </aside>
 
       <main class="main-pane">
@@ -60,6 +89,7 @@
           <a class="tab" href="#work"><span class="tab-mark css">#</span>projects.css <span
               class="tab-close">×</span></a>
           <a class="tab" href="#about"><span class="tab-mark js">JS</span>about.js <span class="tab-close">×</span></a>
+          <a class="tab" href="#ai"><span class="tab-mark ai">✦</span>ai-workflow.md <span class="tab-close">×</span></a>
         </div>
         <div class="breadcrumbs"><span>portfolio</span><b>›</b><span>index.html</span><b>›</b><span
             class="crumb-current">main</span></div>
@@ -69,85 +99,100 @@
             <div class="line-numbers" aria-hidden="true">
               01<br />02<br />03<br />04<br />05<br />06<br />07<br />08<br />09<br />10<br />11<br />12</div>
             <div class="code-content">
-              <div class="code-comment">&lt;!-- Hey there, I'm Alex. I build WordPress sites that work hard. --&gt;
+              <div class="code-comment">&lt;!-- WordPress developer · open to new projects --&gt;
               </div>
-              <h1><span class="syntax-tag">&lt;h1&gt;</span><br /><span class="hero-indent">Building
-                  <em>better</em><br />websites with WordPress.</span><br /><span class="syntax-tag">&lt;/h1&gt;</span>
-              </h1>
-              <p class="hero-copy"><span class="syntax-tag">&lt;p&gt;</span> WordPress developer creating fast, flexible
-                websites with custom themes, clean code, and Elementor builds that clients can actually edit. <span
+              <p class="hero-hello">Hi, I'm</p>
+              <h1 class="hero-name"><span class="syntax-tag">&lt;h1&gt;</span><span class="name-text">Pavitar <em>Singh</em></span><span
+                  class="syntax-tag">&lt;/h1&gt;</span></h1>
+              <p class="hero-role">Building <em>better</em> websites with WordPress.</p>
+              <p class="hero-copy"><span class="syntax-tag">&lt;p&gt;</span> WordPress developer building fast custom themes,
+                WooCommerce stores and Elementor sites that clients can actually edit. <span
                   class="syntax-tag">&lt;/p&gt;</span></p>
               <div class="hero-actions"><a class="button primary" href="#work">View my work <span>→</span></a><a
                   class="button ghost" href="#contact">Start a project <span>↗</span></a></div>
+              <ul class="hero-stats" aria-label="Highlights">
+                <li><b>02</b><span>live websites</span></li>
+                <li><b>03</b><span>certifications</span></li>
+                <li><b>100%</b><span>hand-coded theme</span></li>
+              </ul>
               <div class="availability"><span class="pulse"></span> Available for select WordPress projects <span
-                  class="availability-dim">/ 2024—25</span></div>
+                  class="availability-dim">/ 2026</span></div>
             </div>
             <div class="hero-aside">
               <div class="portrait-card">
                 <div class="portrait-spark">✦</div>
-                <div class="portrait-initials">AM</div>
-                <div class="portrait-label">Alex Morgan<br /><span>wordpress developer</span></div>
+                <div class="portrait-initials">PS</div>
+                <div class="portrait-label"><strong>Pavitar Singh</strong><span>WordPress developer</span></div>
               </div>
-              <div class="hero-location"><span>⌖</span> Based in London, UK<br /><span class="muted">Working globally ·
-                  UTC+1</span></div>
+              <div class="stack-chips" aria-label="Main tools"><span>WordPress</span><span>WooCommerce</span><span>Elementor</span><span>PHP</span><span>JS</span></div>
+              <div class="hero-location"><span>⌖</span> Open to remote work<br /><span class="muted">Freelance &amp; full-time</span></div>
             </div>
           </section>
 
           <section class="content-section" id="work">
             <div class="section-heading"><span class="line-index">15</span><span class="section-kicker">// selected
-                work</span><span class="heading-rule"></span><span class="section-count">03 builds</span></div>
+                work</span><span class="heading-rule"></span><span class="section-count">02 live builds</span></div>
             <div class="projects">
-              <article class="project-card project-lime">
-                <div class="project-visual visual-dashboard">
-                  <div class="mock-nav"><b>Northstar</b><span>Overview&nbsp;&nbsp; Reports&nbsp;&nbsp;
-                      Team</span><i>●</i></div>
-                  <div class="chart-label">Revenue overview <small>+18.4%</small></div>
-                  <div class="chart"><span></span><span></span><span></span><span></span><span></span><span></span>
-                  </div>
-                  <div class="metric"><b>$248,901</b><small>↑ 12.8% this month</small></div>
-                </div>
+              <article class="project-card project-lavender">
+                <a class="project-visual site-preview" href="https://fictional-university.page.gd/" target="_blank" rel="noopener"
+                  aria-label="Open the Fictional University website">
+                  <div class="browser-bar"><span class="window-dot red"></span><span class="window-dot amber"></span><span
+                      class="window-dot green"></span><span class="browser-url">fictional-university.page.gd</span><span
+                      class="browser-live">● live</span></div>
+                  <div class="site-viewport"><picture><source srcset="images/fictional-university.webp" type="image/webp" /><img src="images/fictional-university.jpg" alt="Screenshot of the Fictional University website" width="800" height="500" loading="lazy" decoding="async" /></picture></div>
+                  <span class="preview-hint">visit site ↗</span>
+                </a>
                 <div class="project-info">
                   <div><span class="project-number">01</span>
-                    <h3>Northstar Finance</h3>
-                    <p>A conversion-focused finance site with a custom WordPress theme, reusable blocks, and a simple
-                      content workflow.</p>
+                    <h3>Fictional University</h3>
+                    <p>A full university website with programs, events, campuses, a blog and student sign-up, running
+                      on a WordPress theme I coded from scratch.</p>
+                    <div class="build-notes">
+                      <div class="build-title">// how it's built</div>
+                      <ul>
+                        <li>Custom theme written by hand in PHP, no page builder</li>
+                        <li>Custom post types for Programs, Events and Campuses, linked to each other</li>
+                        <li>Custom queries for upcoming and past events, sorted by event date</li>
+                        <li>Live search and front-end features in JavaScript using the WordPress REST API</li>
+                        <li>Front-end assets bundled with @wordpress/scripts (webpack)</li>
+                        <li>Student accounts through WordPress login and registration</li>
+                      </ul>
+                    </div>
                   </div>
-                  <div class="tag-row"><span>WordPress</span><span>PHP</span><span>ACF</span></div><a
-                    class="project-arrow" href="#contact" aria-label="View Northstar Finance project">↗</a>
-                </div>
-              </article>
-              <article class="project-card project-lavender">
-                <div class="project-visual visual-studio">
-                  <div class="studio-top"><span>studio / 03</span><b>FOLIO</b><span>menu +</span></div>
-                  <div class="studio-word">form<br /><i>follows</i><br />feeling</div>
-                  <div class="studio-bottom">Independent design studio<br /><b>Scroll to explore ↓</b></div>
-                </div>
-                <div class="project-info">
-                  <div><span class="project-number">02</span>
-                    <h3>Folio Studio</h3>
-                    <p>A polished agency website built in Elementor with flexible sections, motion details, and an
-                      easy-to-manage CMS.</p>
-                  </div>
-                  <div class="tag-row"><span>Elementor</span><span>WooCommerce</span><span>UI design</span></div><a
-                    class="project-arrow" href="#contact" aria-label="View Folio Studio project">↗</a>
+                  <div class="tag-row"><span>Custom theme</span><span>PHP</span><span>REST API</span><span>JS</span></div><a
+                    class="project-arrow" href="https://fictional-university.page.gd/" target="_blank" rel="noopener"
+                    aria-label="Open the Fictional University website">↗</a>
                 </div>
               </article>
               <article class="project-card project-orange">
-                <div class="project-visual visual-notes">
-                  <div class="notes-head">field notes <span>⌕</span></div>
-                  <div class="note-grid">
-                    <div><b>01</b><strong>The best ideas<br />start small.</strong><small>January 18, 2024</small></div>
-                    <div><b>02</b><strong>On making<br />things clearer.</strong><small>December 04, 2023</small></div>
-                  </div>
-                </div>
+                <a class="project-visual site-preview" href="https://thread.freepage.cc/" target="_blank" rel="noopener"
+                  aria-label="Open the Thread store website">
+                  <div class="browser-bar"><span class="window-dot red"></span><span class="window-dot amber"></span><span
+                      class="window-dot green"></span><span class="browser-url">thread.freepage.cc</span><span
+                      class="browser-live">● live</span></div>
+                  <div class="site-viewport"><picture><source srcset="images/thread.webp" type="image/webp" /><img src="images/thread.jpg" alt="Screenshot of the Thread store website" width="800" height="500" loading="lazy" decoding="async" /></picture></div>
+                  <span class="preview-hint">visit site ↗</span>
+                </a>
                 <div class="project-info">
-                  <div><span class="project-number">03</span>
-                    <h3>Field Notes</h3>
-                    <p>A lightweight editorial website with custom post types, responsive templates, and a
-                      distraction-free publishing experience.</p>
+                  <div><span class="project-number">02</span>
+                    <h3>Thread — Everyday Wear</h3>
+                    <p>A clothing store with a full shop: categories, products in sizes, sale prices, cart and
+                      checkout, plus brand story and journal pages.</p>
+                    <div class="build-notes">
+                      <div class="build-title">// how it's built</div>
+                      <ul>
+                        <li>WordPress + WooCommerce for products, sizes, cart and checkout</li>
+                        <li>Pages designed in Elementor, so the content is easy to edit</li>
+                        <li>Custom "thread-elementor" theme for the base styles and layout</li>
+                        <li>Header and footer built with Elementor Header &amp; Footer Builder</li>
+                        <li>Custom WooCommerce product cards with sale badges and size choice</li>
+                        <li>Fully responsive, with a shipping and returns banner across the site</li>
+                      </ul>
+                    </div>
                   </div>
-                  <div class="tag-row"><span>Custom theme</span><span>PHP</span><span>SEO</span></div><a
-                    class="project-arrow" href="#contact" aria-label="View Field Notes project">↗</a>
+                  <div class="tag-row"><span>WooCommerce</span><span>Elementor</span><span>Theme</span></div><a
+                    class="project-arrow" href="https://thread.freepage.cc/" target="_blank" rel="noopener"
+                    aria-label="Open the Thread store website">↗</a>
                 </div>
               </article>
             </div>
@@ -204,40 +249,132 @@
               <div class="section-heading"><span class="line-index">31</span><span class="section-kicker">// about
                   me</span><span class="heading-rule"></span></div>
               <h2>Good work sits<br />at the <span>intersection</span><br />of code + clarity.</h2>
-              <p>I'm a WordPress developer who turns ideas into flexible, high-performing websites. From a coded theme
-                to an Elementor-powered build, I care about clean details, clear content, and giving clients confidence
-                to take the site forward.</p><a class="text-link" href="#contact">See how I work&nbsp; →</a>
+              <p>I'm a WordPress developer who turns ideas into flexible, fast websites. I write custom themes in PHP
+                and JavaScript when a project needs full control, and build with WooCommerce and Elementor when the client
+                needs to run the site themselves.</p>
+              <ol class="process">
+                <li><b>01</b> Plan the content and pages</li>
+                <li><b>02</b> Design and build the theme or layout</li>
+                <li><b>03</b> Test on every screen, then launch</li>
+                <li><b>04</b> Hand over a site that's easy to edit</li>
+              </ol>
+              <a class="text-link" href="#contact">Start a project&nbsp; →</a>
             </div>
             <div class="skills-panel" id="skills">
               <div class="panel-title"><span>{ }</span> skills.json</div>
-              <pre><span class="json-brace">{</span>
-  <span class="json-key">"wordpress"</span>: [<span class="json-string">"Custom themes"</span>,
-    <span class="json-string">"Elementor"</span>, <span class="json-string">"ACF"</span>],
-  <span class="json-key">"development"</span>: [<span class="json-string">"PHP"</span>, <span class="json-string">"HTML"</span>,
-    <span class="json-string">"CSS"</span>, <span class="json-string">"JavaScript"</span>],
-  <span class="json-key">"workflow"</span>: [<span class="json-string">"Figma"</span>, <span class="json-string">"Git"</span>,
-    <span class="json-string">"SEO"</span>, <span class="json-string">"Performance"</span>],
-  <span class="json-key">"currently"</span>: <span class="json-string">"building better sites"</span>
-<span class="json-brace">}</span></pre>
+              <div class="skills-body">
+                <h3 class="skills-label">Languages</h3>
+                <ul class="lang-grid">
+                  <li class="lang lang-php"><b>PHP</b><span>Themes, templates &amp; WordPress hooks</span></li>
+                  <li class="lang lang-js"><b>JavaScript</b><span>Interactivity, REST API &amp; jQuery</span></li>
+                  <li class="lang lang-html"><b>HTML</b><span>Semantic, accessible markup</span></li>
+                  <li class="lang lang-css"><b>CSS</b><span>Responsive layouts, Flexbox &amp; Grid</span></li>
+                  <li class="lang lang-sql"><b>SQL</b><span>MySQL queries &amp; WordPress database</span></li>
+                </ul>
+                <div class="skill-groups">
+                  <div class="skill-group">
+                    <h3 class="skills-label">WordPress</h3>
+                    <ul class="chips"><li>Custom themes</li><li>Custom post types</li><li>REST API</li><li>ACF</li><li>Gutenberg blocks</li></ul>
+                  </div>
+                  <div class="skill-group">
+                    <h3 class="skills-label">E-commerce &amp; builders</h3>
+                    <ul class="chips"><li>WooCommerce</li><li>Product setup</li><li>Checkout</li><li>Elementor</li></ul>
+                  </div>
+                  <div class="skill-group">
+                    <h3 class="skills-label">Tools &amp; workflow</h3>
+                    <ul class="chips"><li>Git</li><li>webpack</li><li>SEO</li><li>Responsive design</li><li>Performance</li></ul>
+                  </div>
+                </div>
+              </div>
             </div>
           </section>
 
-          <section class="contact-section" id="contact"><span class="line-index">48</span>
+          <section class="content-section ai-section" id="ai">
+            <div class="section-heading"><span class="line-index">40</span><span class="section-kicker">// ai + hand-coded</span><span
+                class="heading-rule"></span><span class="section-count">best of both</span></div>
+            <div class="ai-intro">
+              <h2>Hand-coded skill.<br /><span>AI-powered</span> speed.</h2>
+              <p>I can write every line by hand — and I also know how to work with AI coding tools properly. I use AI to
+                move faster, and my own coding knowledge to check, fix and finish what it produces. You get the speed
+                of AI with the quality and control of a developer who understands the code.</p>
+            </div>
+
+            <div class="ai-columns">
+              <article class="ai-card ai-hand">
+                <div class="ai-card-top"><span class="ai-icon">⌨</span><span class="ai-tag">by hand</span></div>
+                <h3>I know the code</h3>
+                <ul>
+                  <li>Write PHP, JavaScript, HTML, CSS and SQL from scratch</li>
+                  <li>Build custom WordPress themes, post types and queries</li>
+                  <li>Read, debug and fix code line by line</li>
+                  <li>Handle security, performance and clean structure</li>
+                </ul>
+              </article>
+              <article class="ai-card ai-ai">
+                <div class="ai-card-top"><span class="ai-icon">✦</span><span class="ai-tag">with ai</span></div>
+                <h3>I know the AI tools</h3>
+                <ul>
+                  <li>Clear prompts with the right context to get useful code</li>
+                  <li>Quick first drafts, boilerplate and repeated tasks</li>
+                  <li>Refactoring, explaining code and finding bugs faster</li>
+                  <li>Help with content, SEO text and documentation</li>
+                </ul>
+              </article>
+              <article class="ai-card ai-combo">
+                <div class="ai-card-top"><span class="ai-icon">⇄</span><span class="ai-tag">the combination</span></div>
+                <h3>Full use of both</h3>
+                <ul>
+                  <li>AI for speed, my own skills for accuracy</li>
+                  <li>Every AI suggestion is reviewed and tested before use</li>
+                  <li>No copy-paste code I don't understand</li>
+                  <li>Projects finished faster without losing quality</li>
+                </ul>
+              </article>
+            </div>
+
+            <div class="ai-lower">
+              <div class="ai-process">
+                <h3 class="skills-label">How I work with AI</h3>
+                <ol>
+                  <li><b>01</b><div><strong>Plan</strong><span>I decide the structure and what the code must do.</span></div></li>
+                  <li><b>02</b><div><strong>Prompt</strong><span>AI gets clear instructions and the right context.</span></div></li>
+                  <li><b>03</b><div><strong>Review</strong><span>I read every line and fix what's wrong or unsafe.</span></div></li>
+                  <li><b>04</b><div><strong>Hand-tune</strong><span>I refine the code by hand for speed and clean structure.</span></div></li>
+                  <li><b>05</b><div><strong>Test &amp; ship</strong><span>Checked on every screen and browser, then launched.</span></div></li>
+                </ol>
+              </div>
+              <div class="ai-know">
+                <h3 class="skills-label">AI concepts I understand</h3>
+                <ul class="chips">
+                  <li>Large language models (LLMs)</li><li>Prompt engineering</li><li>Context &amp; tokens</li>
+                  <li>AI coding assistants</li><li>AI agents</li><li>AI APIs in websites</li><li>AI-assisted debugging</li>
+                  <li>Limits &amp; hallucinations</li><li>Data privacy with AI</li>
+                </ul>
+                <div class="balance" aria-label="How AI and hand-coding are combined">
+                  <div class="balance-row"><span>AI speed</span><div class="bar"><i style="--w:50%"></i></div></div>
+                  <div class="balance-row"><span>Hand-coded quality</span><div class="bar"><i style="--w:50%"></i></div></div>
+                  <p>= faster delivery, code I fully understand</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="contact-section" id="contact"><span class="line-index">56</span>
             <div>
               <div class="code-comment">// have a WordPress project in mind?</div>
               <h2>Let's make something<br /><em>easy to use.</em></h2><a class="email-link"
-                href="mailto:hello@alexmorgan.dev">hello@alexmorgan.dev <span>↗</span></a>
+                href="mailto:pavitar3335@gmail.com">pavitar3335@gmail.com <span>↗</span></a>
+              <button class="copy-email" type="button" data-email="pavitar3335@gmail.com">copy email</button>
             </div>
-            <div class="contact-meta">© 2024 Alex Morgan<br />WordPress · Themes · Elementor<br /><span>↳ london,
-                uk</span></div>
+            <div class="contact-meta"><strong class="footer-name">Pavitar Singh</strong>© 2026 · WordPress · Themes · Elementor<br /><span>↳ remote</span></div>
           </section>
         </div>
-        <div class="statusbar"><span>✓ Prettier</span><span>⌘ main*</span><span class="status-spacer"></span><span>Ln 1,
+        <div class="statusbar"><span>✓ Prettier</span><span>⌘ main</span><span>● 2 sites live</span><span class="status-spacer"></span><span>Ln 1,
             Col 1</span><span>Spaces: 2</span><span>UTF-8</span><span>⧉</span></div>
       </main>
     </div>
   </div>
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 
 </html>
